@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
+<table><tr>
+<td><a href="https://github.com/2gab">⌂</a></td>
+<td><a href="https://github.com/2gab/path">path</a></td>
+<td><a href="https://github.com/2gab/songs">songs</a></td>
+<td><a href="https://github.com/2gab/notebook">notes</a></td>
+<td><a href="https://github.com/2gab/cheatsheet">cheats</a></td>
+</tr></table>
 
-<!--
-**2gab/2gab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3>2gab</h3>
+<p>~/code ~/music ~/linux</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
